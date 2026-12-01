@@ -1,4 +1,4 @@
-_Updated 2026-11-30 02:56 UTC from PowderBench leaderboards._
+_Updated 2026-12-01 10:11 UTC from PowderBench leaderboards._
 
 ### alps — **#14** of 16 (Powder Accuracy -6.0, 24 rounds)
 
