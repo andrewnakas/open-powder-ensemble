@@ -3,9 +3,9 @@
  "cycle": "2026-12-02T00Z",
  "final": false,
  "merged": true,
- "pr": "https://github.com/andrewnakas/powderbench/pull/1553",
- "submissions": 3,
- "submitted_utc": "2026-12-02T07:04:14+00:00",
+ "pr": "https://github.com/andrewnakas/powderbench/pull/1574",
+ "submissions": 4,
+ "submitted_utc": "2026-12-02T11:19:11+00:00",
  "tiers": {
   "t1": 2139
  },
