@@ -1,0 +1,14 @@
+{
+ "bundle": "nh",
+ "cycle": "2026-12-11T00Z",
+ "final": false,
+ "merged": false,
+ "pr": "https://github.com/andrewnakas/powderbench/pull/1800",
+ "submissions": 1,
+ "submitted_utc": "2026-12-11T11:45:51+00:00",
+ "tiers": {
+  "t1": 2136,
+  "t1x": 3
+ },
+ "updates": 0
+}
